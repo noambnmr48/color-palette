@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #3f0f0f;
+  color: #f0f0f0;
+  min-height: 100vh;
+}
+
+.navbar {
+  padding: 1rem 2.5rem;
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #2e2e2e;
+}
+
+.nav-logo {
+  font-family: 'Space Mono', monospace;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.main-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.page-title { font-family: 'Space Mono', monospace; font-size: 2rem; font-weight: 700; }
+.page-subtitle { color: #888; margin-top: -1rem; }
+
+.demo-section {
+  background: #1a1a1a;
+  border: 1px solid #2e2e2e;
+  border-radius: 12px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.section-label { font-size: 0.95rem; font-weight: 600; color: #ccc; }
+.section-hint { font-size: 0.85rem; color: #666; }
+
+.image-demo { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.demo-image { object-fit: cover; border-radius: 8px; transition: width 0.1s, height 0.1s; }
+.slider-row { display: flex; flex-direction: column; gap: 0.75rem; }
+.slider { width: 200px; accent-color: #f0f0f0; cursor: pointer; }
+.size-label { font-family: 'Space Mono', monospace; font-size: 0.85rem; color: #aaa; }
+
+.palette { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+.swatch-card {
+  flex: 1; min-width: 120px; border-radius: 10px;
+  overflow: hidden; border: 1px solid #2e2e2e;
+  cursor: pointer; transition: transform 0.15s, border-color 0.15s;
+}
+.swatch-card:hover { transform: translateY(-3px); border-color: #555; }
+.swatch { height: 90px; width: 100%; }
+.swatch-info { padding: 0.6rem 0.75rem; background: #111; display: flex; flex-direction: column; gap: 0.2rem; }
+.hex-code { font-family: 'Space Mono', monospace; font-size: 0.8rem; color: #f0f0f0; font-weight: 700; }
+.rgb-code { font-family: 'Space Mono', monospace; font-size: 0.7rem; color: #666; }
+
+.generate-btn {
+  align-self: flex-start; padding: 0.7rem 1.5rem;
+  background: #f0f0f0; color: #0f0f0f; border: none;
+  border-radius: 8px; font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem; font-weight: 600; cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+.generate-btn:hover { background: #d4d4d4; transform: scale(1.02); }
+.generate-btn:active { transform: scale(0.98); }
